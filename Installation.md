@@ -12,3 +12,7 @@
 
 
 In the [releases section](https://github.com/p4sstime/p4sstime-server-resources/releases), you can find the .smx file associated with each release. You can insert it into `[YOURSERVERDIRECTORY]/tf/addons/sourcemod/plugins/` and it will be loaded on your SourceMod server.
+
+### Conflicts
+
+If you are running this plugin AND using the 2023 Jump Pack on your client, remove `tf2_deleteroundtimer.smx`. Deleting the round timer directly stops the JACK from spawning.
