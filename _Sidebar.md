@@ -1,4 +1,4 @@
-* [Foreword](https://github.com/p4sstime/p4sstime-server-resources/wiki)
+* [Home](https://github.com/p4sstime/p4sstime-server-resources/wiki)
 * [Features](https://github.com/p4sstime/p4sstime-server-resources/wiki/Features)
 * [Installation](https://github.com/p4sstime/p4sstime-server-resources/wiki/Installation)
 * [Info for Mappers](https://github.com/p4sstime/p4sstime-server-resources/wiki/Info-for-Mappers)
