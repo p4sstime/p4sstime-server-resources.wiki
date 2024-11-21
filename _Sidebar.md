@@ -3,4 +3,5 @@
 * [Installation](https://github.com/p4sstime/p4sstime-server-resources/wiki/Installation)
 * [Info for Mappers](https://github.com/p4sstime/p4sstime-server-resources/wiki/Info-for-Mappers)
 * [Example Log](https://github.com/p4sstime/p4sstime-server-resources/wiki/Example-Log)
+* [Contributing](https://github.com/p4sstime/p4sstime-server-resources/wiki/Contributing)
 * [Credits](https://github.com/p4sstime/p4sstime-server-resources/wiki/Credits)
