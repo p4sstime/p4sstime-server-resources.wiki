@@ -13,7 +13,7 @@ First, you must set up a TF2 server in order to run the plugin. This can be host
 
 ### Working on the plugin
 
-1. Clone the contents of the repository to the `[server]/tf/addons/sourcemod` folder.
+1. Clone the contents of the repository to the `[server]/tf/addons/sourcemod` folder. The plugin source code can be found under `scripting/`.
 
 _Note: the process from here divulges from Windows and Linux development. I personally use Mint Linux, so this guide will be written from the perspective of a similar machine._
 
