@@ -15,8 +15,6 @@ First, you must set up a TF2 server in order to run the plugin. This can be host
 
 1. Clone the contents of the repository to the `[server]/tf/addons/sourcemod` folder. The plugin source code can be found under `scripting/`.
 
-_Note: the process from here divulges from Windows and Linux development. I personally use Mint Linux, so this guide will be written from the perspective of a similar machine._
-
 #### Linux
 
 2.  The compile shell script in `scripting/compile.sh` will compile all .sp files listed in `scripting/` to `plugins/`. With SourceMod, there should come an executable named `spcomp`, which will compile the plugin for you.
@@ -45,7 +43,9 @@ _Note: the process from here divulges from Windows and Linux development. I pers
 
 #### Windows
 
-I don't have any guidance here for how to compile on Windows yet, sorry. It's compiled like a normal SourceMod plugin with includes.
+It's compiled like a normal SourceMod plugin with includes on Windows. See official documentation [here](https://wiki.alliedmods.net/Compiling_SourceMod_Plugins).
+
+You need to download [Sourcemod](https://www.sourcemod.net/downloads.php?branch=stable) itself. Inside `addons/sourcemod/scripting` is `spcomp64.exe`. Drag the `p4sstime.sp` file onto the .exe. You should get a similar output message like the one above.
 
 ---
 
