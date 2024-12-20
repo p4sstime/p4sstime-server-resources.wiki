@@ -2,7 +2,7 @@ To work on this plugin, here are the steps:
 
 ### Setting up a TF2 server
 
-First, you must set up a TF2 server in order to run the plugin. This can be hosted on your local computer through `sv_lan 1`.
+First, you must set up a TF2 server in order to test the plugin. This can be hosted on your local computer through `sv_lan 1`.
 
 1. Setting up the server:
 
@@ -50,5 +50,7 @@ You need to download [Sourcemod](https://www.sourcemod.net/downloads.php?branch=
 ---
 
 From there on you should be set to modify the .sp files, compile the plugin, and run your SourceMod server. To hot-reload the plugin with new changes, run `sm plugins reload p4sstime` serverside (or `rcon sm plugins reload p4sstime` through rcon), and see your changes!
+
+If you use VS Code, blake++ recommends you use [SourcePawn Studio](https://github.com/Sarrus1/sourcepawn-studio), an extension that makes working in SourcePawn a lot easier and adds a lot of QoL features. You can also set it up to where you can compile within VS Code itself.
 
 Note: this plugin has a _really_ strict `.gitignore`. If you add a new file outside of the `scripting/p4sstime/` folder, chances are it may not be picked up. Remember to include your new file in the `.gitignore`.
