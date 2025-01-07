@@ -17,7 +17,7 @@ First, you must set up a TF2 server in order to test the plugin. This can be hos
 
 #### Linux
 
-2.  The compile shell script in `scripting/compile.sh` will compile all .sp files listed in `scripting/` to `plugins/`. With SourceMod, there should come an executable named `spcomp`, which will compile the plugin for you.
+2.  The compile shell script in `scripting/compile.sh` (`p4sstime-scripts/compile.sh` on `next`) will compile all .sp files listed in `scripting/` to `plugins/`. With SourceMod, there should come an executable named `spcomp`, which will compile the plugin for you.
 
     - _Note: If you open this repository using VSCode, there is a "compile all plugins" task that will run this script for you._
     - Here's expected output:
