@@ -9,9 +9,9 @@ To contact the developers, you can reach us in the [NA 4v4 PASS Time Discord](ht
 ## Developers
 ### Current
 * xCape - Developer, Plugin
-* lcuy - Developer, Plugin
 * resin - Developer, Plugin
 * Speakers - Config Manager
 * flareshmoney - Config Manager
 ### Former
 * blake++ - Developer, Plugin
+* lcuy - Developer, Plugin
